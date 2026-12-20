@@ -7,9 +7,9 @@
 # ---------------------------------------------------------------
 build_page(
     key="diálise",
-    title="Troca de Óleo do Câmbio por Diálise em Sarandi | DT28",
-    description="Troca de fluido do câmbio automático por diálise, com teste do fluido Autool, em Sarandi, atendendo Maringá e região. Até 12x sem juros no cartão.",
-    h1="Troca de óleo de câmbio automático por diálise em Sarandi",
+    title="Troca de Óleo do Câmbio por Diálise em Maringá | DT28",
+    description="Troca de fluido do câmbio automático por diálise, com teste do fluido Autool, em Maringá, atendendo Sarandi e região. Até 12x sem juros no cartão.",
+    h1="Troca de óleo de câmbio automático por diálise em Maringá",
     lead="Renovação do fluido da transmissão com equipamento de diálise, quando tecnicamente indicada, e teste do fluido com equipamento Autool.",
     eyebrow="Troca de fluido",
     wa_msg="Olá! Quero fazer a troca de óleo do câmbio automático por diálise. Carro/ano: ____ Tipo de câmbio (se souber): ____ Quilometragem: ____ Melhor dia para agendar: ____",
@@ -88,8 +88,8 @@ build_page(
         <p>Saiba mais sobre a <a href="/programacao-tcm">programação de TCM</a> e sobre o <a href="/cambio-dsg">câmbio DSG</a>, outro sistema de dupla embreagem atendido pela DT28.</p>
 
         <div class="content-image">
-          <img src="/img/diagnostico-eletronico.webp" alt="Oficina da DT28 Câmbios Automáticos em Sarandi com veículos nos elevadores" loading="lazy" decoding="async" width="680" height="424">
-          <span class="content-image-cap">Estrutura da DT28 em Sarandi para diagnóstico e reparo</span>
+          <img src="/img/diagnostico-eletronico.webp" alt="Oficina da DT28 Câmbios Automáticos com veículos nos elevadores" loading="lazy" decoding="async" width="680" height="424">
+          <span class="content-image-cap">Estrutura da DT28 para diagnóstico e reparo</span>
         </div>
     """,
     faq_items=[
@@ -108,8 +108,8 @@ build_page(
 build_page(
     key="tcm",
     title="Programação de Módulo TCM do Câmbio em Sarandi e Maringá | DT28",
-    description="Comprou um módulo TCM novo ou vai substituir o do câmbio? Fazemos a programação, clonagem e gravação de VIN com equipamento avançado. DT28 em Sarandi.",
-    h1="Diagnóstico e programação de TCM em Sarandi",
+    description="Comprou um módulo TCM novo ou vai substituir o do câmbio? Fazemos a programação, clonagem e gravação de VIN com equipamento avançado. DT28 em Maringá.",
+    h1="Diagnóstico e programação de TCM em Maringá",
     lead="Programação do módulo de controle da transmissão com aparelho avançado, clonagem de módulo e instalação de código VIN.",
     eyebrow="Módulo de transmissão",
     wa_msg="Olá! Preciso de diagnóstico ou programação de TCM. Carro/ano: ____ Câmbio: ____ O que aconteceu: ____",
@@ -197,6 +197,6 @@ build_page(
         ("Como agendar uma avaliação na DT28?", "Pelo WhatsApp (44) 99803-4786, sujeito à aprovação do especialista."),
     ],
     hero_img="/img/diagnostico-eletronico.webp",
-    hero_img_alt="Oficina da DT28 Câmbios Automáticos em Sarandi com caminhonete e carros nos elevadores",
+    hero_img_alt="Oficina da DT28 Câmbios Automáticos com caminhonete e carros nos elevadores",
     hero_img_w="680", hero_img_h="424",
 )

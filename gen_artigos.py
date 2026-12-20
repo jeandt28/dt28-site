@@ -48,8 +48,8 @@ build_page(
         <p>Primeiro, fazemos a leitura eletrônica da transmissão. Depois, avaliamos o nível e a condição do fluido, inclusive com o testador Autool, e fazemos os testes necessários para encontrar a causa. Só então indicamos o serviço. Assim, você não paga por peça que não precisava.</p>
 
         <div class="content-image">
-          <img src="/img/diagnostico-veiculo.webp" alt="Diagnóstico de câmbio automático patinando na oficina DT28 em Sarandi" loading="lazy" decoding="async" width="1536" height="1024">
-          <span class="content-image-cap">Diagnóstico na oficina da DT28, em Sarandi</span>
+          <img src="/img/diagnostico-veiculo.webp" alt="Diagnóstico de câmbio automático patinando na oficina DT28" loading="lazy" decoding="async" width="1536" height="1024">
+          <span class="content-image-cap">Diagnóstico na oficina da DT28</span>
         </div>
 
         <h2>Prevenção</h2>
@@ -58,7 +58,7 @@ build_page(
     faq_items=[
         ("Trocar o óleo resolve o câmbio patinando?", "Às vezes, quando a causa é o fluido. Mas se já existe desgaste interno, só a troca de óleo não resolve. Por isso o diagnóstico vem antes."),
         ("O câmbio patinando pode quebrar de vez?", "Pode piorar com o uso. Quanto antes for avaliado, maiores as chances de um reparo mais simples."),
-        ("Vocês fazem o diagnóstico em Sarandi e Maringá?", "Sim. A DT28 fica em Sarandi e atende Sarandi, Maringá e região. O pré-diagnóstico é gratuito, com agendamento pelo WhatsApp (44) 99803-4786."),
+        ("Vocês fazem o diagnóstico em Sarandi e Maringá?", "Sim. A DT28 fica em Maringá e atende Sarandi, Maringá e região. O pré-diagnóstico é gratuito, com agendamento pelo WhatsApp (44) 99803-4786."),
     ],
     hero_img="/img/diagnostico-veiculo.webp",
     hero_img_alt="Técnico da DT28 avaliando câmbio automático com sintoma de patinação",
@@ -112,7 +112,7 @@ build_page(
         <p>Fazemos a leitura eletrônica, avaliamos o fluido e testamos o funcionamento da transmissão para encontrar a causa real. Depois do diagnóstico, explicamos o problema e o serviço indicado antes de qualquer reparo.</p>
 
         <div class="content-image">
-          <img src="/img/oficina-interior.webp" alt="Oficina da DT28 Câmbios Automáticos em Sarandi" loading="lazy" decoding="async" width="1365" height="768">
+          <img src="/img/oficina-interior.webp" alt="Oficina da DT28 Câmbios Automáticos" loading="lazy" decoding="async" width="1365" height="768">
           <span class="content-image-cap">Oficina da DT28, especializada em câmbio automático</span>
         </div>
     """,

@@ -181,7 +181,7 @@ PAGE_TMPL = """<!DOCTYPE html>
       <p class="hero-lead">{lead}</p>
       <div class="hero-trust" style="margin-top:16px">
         <span><svg class="icon-sm icon" aria-hidden="true"><use href="#i-check"/></svg>Pré-diagnóstico gratuito</span>
-        <span><svg class="icon-sm icon" aria-hidden="true"><use href="#i-pin"/></svg>Rua Tiradentes, 782 · Sarandi/PR</span>
+        <span><svg class="icon-sm icon" aria-hidden="true"><use href="#i-pin"/></svg>Rua Almerinda Silveira Coelho, 545 · Maringá/PR</span>
         <span><svg class="icon-sm icon" aria-hidden="true"><use href="#i-shield"/></svg>Garantia por escrito</span>
       </div>
       <div class="cta-row" style="margin-top:24px">
@@ -214,7 +214,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         <h3>Pré-diagnóstico gratuito</h3>
         <p>Envie o modelo, o ano, o tipo de câmbio (se souber) e o sintoma. Nossa equipe orienta o próximo passo e combina o melhor dia para avaliar o veículo.</p>
         <a class="btn btn-primary btn-block" href="{wa_specific}"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-whatsapp"/></svg> Falar no WhatsApp</a>
-        <p style="margin-top:16px;font-size:13px">Rua Tiradentes, 782 – Jardim Panorama, Sarandi/PR<br>Seg. a sex.: 08h–12h · 13h30–18h<br>Atendemos Sarandi, Maringá, Paiçandu, Marialva e região<br><a href="tel:+5544998034786">(44) 99803-4786</a></p>
+        <p style="margin-top:16px;font-size:13px">Rua Almerinda Silveira Coelho, 545 – Jardim Nova América, Maringá/PR<br>Seg. a sex.: 08h–12h · 13h30–18h<br>Atendemos Sarandi, Maringá, Paiçandu, Marialva e região<br><a href="tel:+5544998034786">(44) 99803-4786</a></p>
       </aside>
     </div>
   </section>
@@ -286,8 +286,8 @@ def faq_schema(items):
 PROVIDER = {"@type": "AutoRepair", "@id": "https://www.dt28cambioautomaticos.com.br/#empresa",
             "name": "DT28 Câmbios Automáticos", "telephone": "+55-44-99803-4786",
             "url": "https://www.dt28cambioautomaticos.com.br/",
-            "address": {"@type": "PostalAddress", "streetAddress": "Rua Tiradentes, 782 - Jardim Panorama",
-                        "addressLocality": "Sarandi", "addressRegion": "PR", "postalCode": "87113-060", "addressCountry": "BR"}}
+            "address": {"@type": "PostalAddress", "streetAddress": "Rua Almerinda Silveira Coelho, 545 - Jardim Nova América",
+                        "addressLocality": "Maringá", "addressRegion": "PR", "postalCode": "87047-061", "addressCountry": "BR"}}
 
 AREA = [{"@type": "City", "name": c} for c in ("Sarandi", "Maringá", "Paiçandu", "Marialva")]
 
