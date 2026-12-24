@@ -1,0 +1,23 @@
+/* DT28 — tema 2026: parede preta, piso epóxi cinza, prata e vermelho. Carregado depois de styles.css em todas as páginas. */
+@font-face{font-family:"Archivo";src:url("/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{
+  --black:#050505;--bg-1:#050505;--bg-2:#121314;--bg-3:#1b1c1e;--card:#121314;--card-border:#34373a;--line:#2b2e30;
+  --gray-100:#eef0f1;--gray-300:#c3c7ca;--gray-500:#969b9f;--gray-600:#858a8e;
+  --red:#d6001c;--red-dark:#a80016;--red-light:#ff5263;--epoxi:#b3b6b8;
+  --radius-sm:4px;--radius:6px;--radius-lg:6px;--shadow:none;
+  --ff:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+h1,h2,h3,.btn{font-stretch:112%}
+h1,.section-title,.content-block h2{font-stretch:122%;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+.btn,.btn-lg{border-radius:4px;white-space:nowrap}
+@media(max-width:480px){.btn{white-space:normal}}
+.btn-primary{background:var(--red);box-shadow:none}
+.btn-primary:hover{background:#ee0a29;box-shadow:none;transform:none}
+.btn-primary::after{display:none}
+.eyebrow{background:none;border:0;padding:0;border-radius:0;text-transform:none;letter-spacing:0;font-size:15px;color:var(--gray-300)}
+.eyebrow::before{display:none}
+.section-head .section-title{padding-bottom:0}.section-head .section-title::after{display:none}
+.card-icon,.social-btn,.menu-btn,.related-row a,.brand-pill,.tcm-note{border-radius:4px}
+.wa-float{border-radius:4px}
+.site-header{background:rgba(5,5,5,.86)}
+@media(max-width:1180px){.header-social,.header-actions .btn-outline{display:none!important}}
